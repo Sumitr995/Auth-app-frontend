@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { User, LogOut, Shield, KeyRound, Mail, Activity, Lock, Bell } from 'lucide-react';
-import DashNavbar from '../Components/DashNavbar_TEMP.jsx';
+import DashNavbar from '../Components/DashNavbar.jsx';
 import DashMain from '../Components/DashMain';
 import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
